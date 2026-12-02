@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>IHS - RL Assets</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app">
+    <header class="header">
+      <div class="brand">
+        <span class="logo">IHS - RL Assets</span>
+        <span class="subtitle">Rocket League Archive</span>
+      </div>
+
+      <div class="controls">
+        <input
+          type="search"
+          id="searchInput"
+          class="search"
+          placeholder="Search files..."
+          aria-label="Search files"
+        />
+        <button id="homeBtn" class="btn" type="button">Root</button>
+      </div>
+    </header>
+
+    <nav class="bar" aria-label="Breadcrumb">
+      <div id="breadcrumb" class="breadcrumb"></div>
+      <span id="count" class="count">0 files</span>
+    </nav>
+
+    <div class="layout">
+      <aside class="sidebar">
+        <div class="label">Folders</div>
+        <ul id="folderTree" class="tree"></ul>
+      </aside>
+
+      <main class="main">
+        <section id="foldersSection" class="section">
+          <div class="label">Folders</div>
+          <div id="folderGrid" class="folder-grid"></div>
+        </section>
+
+        <section class="section">
+          <div class="label">Files</div>
+          <div id="fileGrid" class="file-grid"></div>
+          <div id="empty" class="empty hidden">No files found.</div>
+        </section>
+      </main>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
